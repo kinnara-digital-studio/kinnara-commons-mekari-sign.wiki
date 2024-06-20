@@ -29,6 +29,35 @@ Digital signature is an advanced signature could be a secure, electronic way to 
 Here is the flowchart of Mekari eSign, for the details you can check this out from this [link](https://drive.google.com/file/d/1IaF37UxNFVxHj-jMasqnvpWdu6K72FhU/view?usp=drive_link).
 ![Mekari eSign drawio](https://github.com/kinnara-digital-studio/kinnara-commons-mekari-sign/assets/163828168/0377cb49-3a31-4757-8409-bf57d9a70e3c)
 
+
+```mermaid 
+flowchart TD 
+     subgraph Requestor
+          A([Start]) --> B[Get Client ID and Client Secret]
+          B --> L[Client ID and Client Secret]
+          C --> M[Authorization Code]
+          D --> N[Bearer Token]
+          O --> P{Request Auto Sign}
+          P -- Yes --> E[Request Auto sign by global sign digital signature]
+          P -- No --> F[Request sign the document by global sign digital signature]
+          
+     end
+
+     subgraph Mekari
+          L --> C["Get Authorized Code (via browser)"]
+          M --> D[Get User Auth Token]
+          N --> O[Upload document and request sign]
+          E --> G{eKYC Request}; 
+          F --> G{eKYC Request};
+          G -- Yes --> H[Signed Document]
+          G -- Yes --> I[Signed Manually]
+          I -- Yes --> H[Signed Document]
+          G -- No --> J[Preview Document]
+          H --> K([End]); 
+          J --> K([End]);
+     end
+```
+
 ## Change Log ##
 
 
