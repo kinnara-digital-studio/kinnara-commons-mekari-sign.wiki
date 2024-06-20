@@ -26,7 +26,7 @@ Digital signature is an advanced signature could be a secure, electronic way to 
 
 ## FlowChart
 Here is the flowchart of Mekari eSign, for the details you can check this out from this [link](https://drive.google.com/file/d/1IaF37UxNFVxHj-jMasqnvpWdu6K72FhU/view?usp=drive_link).
-![eSign Mekari drawio](https://github.com/kinnara-digital-studio/kinnara-commons-mekari-sign/assets/163828168/5655ec80-053c-4068-96bc-f493093ba1df)
+![Mekari eSign drawio](https://github.com/kinnara-digital-studio/kinnara-commons-mekari-sign/assets/163828168/6adf9d13-51bf-4d79-87ee-5ea194bd8653)
 
 ## Change Log ##
 
