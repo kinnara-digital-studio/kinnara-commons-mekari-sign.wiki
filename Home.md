@@ -9,19 +9,23 @@ You can get the postman documentation from [here](https://documenter.getpostman.
 ## Mekari eSign contains : 
 * Global sign
 * PSrE sign
+* eMeterai
 * eKYC
 * Auto Sign
 * Bulk Sign
 
 ## Overview
-Digital signature 
-* Global sign
-* PSrE sign
-* eKYC
-* Auto Sign
-* Bulk Sign
+
+Digital signature is an advanced signature could be a secure, electronic way to affirm the realness and astuteness of a report or message utilizing encryption.
+* Global sign : Worldwide Sign may be a particular type of computerized signature by Mekari eSign that's a universally recognized Certificate Specialist (CA), satisfactory in a wide extend of universal uses of common computerized marks. To approve Worldwide marking legitimacy you'll open the archive utilizing the AdobeReader DC desktop application on the signature board validator. 
+* PSrE sign : PSrE Sign could be a particular sort of computerized signature by Mekari eSign that particularly complies with the Indonesian Government beneath the Indonesian Certification Specialist (CA) which is directed by the Service of Communication and Informatics (Kemenkominfo). To approve PSrE marking legitimacy you'll be able yield the report through this link [https://tte.kominfo.go.id/verifyPDF](https://tte.kominfo.go.id/verifyPDF).
+* eMeterai : e-Materai could be a particular sort of electronic stamp with unmistakable highlights and security components issued by the Peruri. To approve e-Meterai electronic stamp legitimacy you'll yield the archive through this link [https://verification.peruri.co.id/](https://verification.peruri.co.id/).
+* eKYC : eKYC, or electronic Know Your Client, could be a computerized prepare for confirming the personality of clients. It replaces conventional, paper-based KYC forms, leveraging innovation to streamline and robotize character confirmation. 
+* Auto Sign : The archive era handle can be overwhelming since it requires much exertion to be entered physically and with the auto-sign highlight, a tall number of records for day by day commerce can be marked naturally by underwriters.
+* Bulk Sign : Marking a tall number of records for the day by day trade of records can be overwhelming since it requires much exertion to be entered physically. With the bulk-sign include, the underwriter can sign numerous reports at as it were one ask. 
 
 ## FlowChart
+Here is the flowchart of Mekari eSign, for the details you can check this out from this [https://drive.google.com/file/d/1IaF37UxNFVxHj-jMasqnvpWdu6K72FhU/view?usp=sharing](link).
 ![eSign Mekari drawio](https://github.com/kinnara-digital-studio/kinnara-commons-mekari-sign/assets/163828168/5655ec80-053c-4068-96bc-f493093ba1df)
 
 ## Change Log ##
