@@ -1,6 +1,6 @@
 # Welcome to the kinnara-commons-mekari-sign wiki! #
 
-PDF eSign using [Mekari API documentation](https://drive.google.com/file/d/1UnjqIXeA_gsk4YvkwC2AVApB9kQy69BE/view).
+PDF eSign using Mekari API documentation.
 
 ## Postman Documentation
 
