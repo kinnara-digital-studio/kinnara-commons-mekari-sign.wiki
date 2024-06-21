@@ -53,7 +53,7 @@ flowchart TD
           F --> G{eKYC Request};
           G -- Yes --> H[Signed Document]
           G -- Yes --> I[Signed Manually]
-          I -- Yes --> H[Signed Document]
+          I --> H[Signed Document]
           G -- No --> J[Preview Document]
           H --> K([End]); 
           J --> K([End]);
