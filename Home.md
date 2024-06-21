@@ -60,6 +60,3 @@ flowchart TD
      end
 ```
 
-## Change Log ##
-
-
