@@ -32,11 +32,13 @@ Here is the flowchart of Mekari eSign, for the details you can check this out fr
 
 ```mermaid 
 flowchart TD 
+     B --> L[Client ID and Client Secret]
+     C --> M[Authorization Code]
+     D --> N[Bearer Token]
      subgraph Requestor
           A([Start]) --> B[Get Client ID and Client Secret]
-          B --> L[Client ID and Client Secret]
-          C --> M[Authorization Code]
-          D --> N[Bearer Token]
+          C
+          D
           O --> P{Request Auto Sign}
           P -- Yes --> E[Request Auto sign by global sign digital signature]
           P -- No --> F[Request sign the document by global sign digital signature]
