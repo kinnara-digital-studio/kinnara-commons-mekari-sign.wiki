@@ -12,6 +12,7 @@ You can get the postman documentation from [here](https://documenter.getpostman.
 * eMeterai
 * eKYC
 * Auto Sign
+* Bulk Sign
 
 ## Overview
 
@@ -22,6 +23,9 @@ Digital signature is an advanced signature could be a secure, electronic way to 
 * **eMeterai** : e-Meterai could be a particular sort of electronic stamp with unmistakable highlights and security components issued by the Peruri. To approve e-Meterai electronic stamp legitimacy you'll yield the archive through this link [https://verification.peruri.co.id/](https://verification.peruri.co.id/).
 * **eKYC** : eKYC, or electronic Know Your Client, could be a computerized prepare for confirming the personality of clients. It replaces conventional, paper-based KYC forms, leveraging innovation to streamline and robotize character confirmation. 
 * **Auto Sign** : The archive era handle can be overwhelming since it requires much exertion to be entered physically and with the auto-sign highlight, a tall number of records for day by day commerce can be marked naturally by underwriters.
+* **Bulk Sign** : Signing a high number of documents for the daily business of documents can be daunting since
+it requires much effort to be entered manually. With the bulk-sign feature, the signer can sign
+multiple documents at only one request.
 
 ## FlowChart
 Here is the flowchart of Mekari eSign, for the details you can check this out from this [link](https://drive.google.com/file/d/1IaF37UxNFVxHj-jMasqnvpWdu6K72FhU/view?usp=drive_link).
