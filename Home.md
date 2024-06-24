@@ -29,7 +29,7 @@ multiple documents at only one request.
 
 ## FlowChart
 Here is the flowchart of Mekari eSign, for the details you can check this out from this [link](https://drive.google.com/file/d/1IaF37UxNFVxHj-jMasqnvpWdu6K72FhU/view?usp=drive_link).
-![Mekari eSign drawio](https://github.com/kinnara-digital-studio/kinnara-commons-mekari-sign/assets/163828168/0377cb49-3a31-4757-8409-bf57d9a70e3c)
+![Updated Mekari eSign drawio](https://github.com/kinnara-digital-studio/kinnara-commons-mekari-sign/assets/163828168/56e8634b-0765-4b50-996b-59e759466010)
 
 
 ```mermaid 
